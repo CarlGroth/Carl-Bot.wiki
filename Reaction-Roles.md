@@ -1,0 +1,22 @@
+You add roles to yourself by clicking on the reactions, you need manage server to make the reaction message and both you and the bot has to be able to assign the roles (it will warn you about this while creating it)
+
+To remove a bot message, simply delete the message like you would delete any other message, it's handled by the bot automatically.
+
+|Name|Aliases   |Args   |Example   |Usage
+|---|---|---|---|---|
+|**!rr make**| setup| --|--|Starts the interactive setup to get you started with reaction roles|
+|rr show| display| --| --| Shows the emoji-role pairs and their associated message id, useful for rr add|
+|**!rr edit**| --| message_id title \| description |!rr edit 23094823094823490 Games \| Click on the games you want to be notified by|Edits the title and description, works like it does in the make command|
+|**!rr remove**| rm del| role|!rr remove fortnite|Removes an emoji-reaction pair from the specified bot message (and more importantly, from the database)|
+|**!rr add**| create| message_id emoji role|!rr add 1238901239812 :angel: pure|Adds the emoji-role pair to the message and the database. **NOTE:** This message id can belong to other people than carlbot, and the same emoji can be used for different messages for different roles (useful for regional roles)|
+|**!rr color**|colour|message_id color|!rr color #00ee28|Changes the accent color of the specified  bot message|
+|**!rr addmany** |-- | message_id emoji role... | !rr addmany 1238901239812 :angel: pure :poop: fortnite :grin: league of legends | **SEPARATE EACH EMOJI-ROLE PAIR WITH A NEWLINE** Works like **!rr add** except it adds more than one role at a time |
+|**!rr unique** | -- | messge_id | !rr unique 123817349589 | Marks a message as 'unique' meaning a member can only claim one role from this message at a time, this works per message. Automatically removes the old reactions for you|
+|**!rr link** | -- | base_message_id linked_message_id | !rr link 2389742349827 1239179273791283 | By linking two messages together, only one role from either message can be self-assigned. If you have 30 color roles for instance, linking the two messages together (since the limit is 20/message) allows a smooth, user-friendly experience when picking up roles. More than two messages can be linked together by using the same command a second time. |
+|**!rr unlink** | -- | message_id | !rr unlink 2389742349827 | This breaks apart the entire group created by `!rr link` This means if you had three messages linked together, none of them will be after using this command. |
+|**!rr aio** | -- | channel color "text \| description" emoji role | !rr aio #reaction eeaaee "hello there \| this is a description" :red: hello :purple: there | **SEPARATE EACH EMOJI-ROLE PAIR WITH A NEWLINE** This is meant for power users who wish to create everything with just one command. The title and description have to be enclosed in double quotes. |
+|**!rr aiou** | -- | -- | -- | Works like **!rr aio** but also marks the message as unique |
+
+![](https://i.imgur.com/moovPZy.png)
+
+[The fastest and most reliable unique reaction roles of any bot.](https://i.imgur.com/A7ShLfZ.mp4)
