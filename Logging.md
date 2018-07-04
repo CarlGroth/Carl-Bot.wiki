@@ -1,8 +1,5 @@
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
-|**!set log**  |--   |channel   |!set log #bot_logs   |Choose where the bot logs things to    |
-|**!set twitch**   |--   |channel   |!set twitch #couch   |Choose which channel the bot announces twitch streams to   |
-|**!set bot**   |--   | channel   |!set bot #bot-abuse   |Choose which channel restricted commands/tags go to   |
 |**!config**   |--   |--   |--   |Shows what the bot logs, what channels it doesn't log from, channels it ignores commands from, disabled commands, banned users, logging channel, twitch channel and prefixes   |
 |**!log embed** | -- | -- | -- | Toggles between the standard logs with embeds and the old text-based logging|
 |**!log discord**| -- | -- | -- | Toggles logging discord invites posted |
