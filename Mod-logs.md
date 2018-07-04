@@ -1,0 +1,13 @@
+
+
+|Name|Aliases   |Args   |Example   |Usage
+|---|---|---|---|---|
+|**!modlog create** | -- | name | !modlog create auditlog | Creates a modlog where moderation actions will be logged.|
+|**!modlog set** | -- | #channel | !modlog set #modlog | Sets an already existing channel to send action to (make sure the bot has the permissions requried to post in the channel)|
+|**!modlog clear** | -- | -- | -- | Makes the bot stop logging actions to the channel|
+|**!modlog from** | -- | user | !modlog from @Carl#0001 | Retrieves all infractions for a member with the responsible moderator. |
+|**!reason** | -- | id reason | !reason 17 Spamming nazi imagery | Sets a reason for a modlog entry, useful for cases where you either banned manually or forgot to specify a reason |
+
+Useful for transparency and organizing
+
+![](https://i.imgur.com/QXEG0Cr.png)
