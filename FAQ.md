@@ -39,3 +39,8 @@ Yes! `!tag prompt`
 #### I set up a highlight word but it's not working
 
 Yes it is. The bot tries to detect when you're reading the chat and not spam you with unnecessary pings. If you wish to see if a message would have triggered any of your words, use `!hl match <sentence>`
+
+#### Another bot has the same command and they both respond, what do I do?
+
+Depends on what you're after. If you need to use both, you're pretty much forced to change the prefix of either bot. If you're after just the non-carlbot command, you can disable it with `!disable <command>`. If you just want carlbot's command, I suppose you could create an alias using tags and `c{}` see the "Advanced tag usage" section for more information.
+
