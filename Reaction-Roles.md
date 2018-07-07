@@ -20,3 +20,5 @@ To remove a bot message, simply delete the message like you would delete any oth
 ![](https://i.imgur.com/moovPZy.png)
 
 [The fastest and most reliable unique reaction roles of any bot.](https://i.imgur.com/A7ShLfZ.mp4)
+
+[An example of me setting up reaction roles in my personal server](https://i.imgur.com/W2KAAPa.png)
