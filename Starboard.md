@@ -8,3 +8,5 @@
 |!star self   |--   |--   |--   |Toggles being able to star your own posts |
 
 Star messages, have them posted to a channel. It's a fun way to save funny/interesting messages in a place where everyone can see them.
+
+![](https://i.imgur.com/FIpBei2.png)
