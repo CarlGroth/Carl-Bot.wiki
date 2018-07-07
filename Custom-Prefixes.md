@@ -9,3 +9,5 @@ By default this is set to ! and ?
 |**!prefix set** | -- | prefix | !prefix set "haha " | Sets the specified prefix to be the ONLY prefix in the server
 |**!prefix remove**   |delete   |prefix   |!prefix remove !   |Removes a prefix, same limits as !prefix add applies here, can't remove mentioning the bot.   |
 |**!prefix clear**   |--   |--   |--   |Removes all prefixes except mentioning the bot. This (obviously) means you need to mention the bot to register more prefixes   |
+
+![](https://i.imgur.com/tSvDMVy.png)
