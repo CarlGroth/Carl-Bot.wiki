@@ -2,6 +2,8 @@
 
 Most people are probably best off using `!rr make` simply because it guides you through the process and tries to tell you what went wrong if any. Other ways of doing it includes using `!rr aio` which results in the same result as `!rr make` but with just a single command, it uses some weird syntax if you are unfamiliar, so I would recommend sticking to `!rr make` until you are familiar with the bot. 
 
+[Here is a screenshot of me setting up unique reaction roles for my bot help server](https://i.imgur.com/W2KAAPa.png)
+
 #### Why does the bot complain about requiring more permissions? I've given it manage roles already!
 
 The way discord decides if you can add a role or not is based on two things:
