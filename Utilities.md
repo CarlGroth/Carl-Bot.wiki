@@ -13,3 +13,4 @@
 |!roll   |--   |[[lower-]upper]   |!roll 100-1100   |Works just like in wow, defaults to 1 to 100. Changing just one number will change the upper bound.   |
 |!flip | coin | -- | -- | Flips a coin|
 |!google | g | query | !g umami wiki | Like googling, safesearch is set to medium.|
+|!avatar|  | [user] | !avatar | Shows the avatar of a mentioned user or yourself if you don't.|
