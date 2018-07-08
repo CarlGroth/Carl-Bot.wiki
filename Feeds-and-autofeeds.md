@@ -1,7 +1,7 @@
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
 |**!feed**   | !feeds  |--   |--   |Lists all the feeds that have been set up in the server.   |
-|**!feed create**| --|name role |!feed create ffxiv final fantasy xiv|Creates a feed in the channel the command is used with with a specific name and a specific role that will be mentioned.|
+|**!feed create**| --|name role |!feed create ffxiv final fantasy xiv|Creates a feed in the channel the command is used in with a specific name and a specific role that will be mentioned.|
 |**!feed announce**| !announce| name content... | !feed announce ffxiv Hey guys, patch 1.0.12 has been released |Makes an announcement to the specified feed. |
 |**!feed delete** | - del remove |name | !feed delete ffxiv | Deletes a feed. Note: This does not delete the associated role, so if you created one specifically for a feed, you need to delete it. |
 |**!feed clear** | -- |-- | -- | Deletes ALL feeds from the server. |
