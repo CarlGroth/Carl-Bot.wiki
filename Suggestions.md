@@ -11,6 +11,3 @@
 |**!deny**    | --  | <case_id> [reason]  | !deny 6 This is literally impossible due to how discord works  | Denies a suggestion  |
 |**!consider**    | --  | <case_id> [reason]  | !consider 4 I'm not sure if this would really add that much, but if the people want it...  | Marks a suggestion as being considered.  |
 |**!implemented**    | --  | <case_id> [reason]  | !implemented 5 the command is !youtubesub \<channel> | Marks a suggestion as implemented |
-|    | --  | --  | --  |  |
-|    | --  | --  | --  |  |
-|    | --  | --  | --  |  |
