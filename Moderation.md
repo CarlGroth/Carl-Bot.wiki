@@ -18,3 +18,6 @@
 |**!unmute** | -- | user | !unmute @Carl#0001 | Unmutes a member |
 |**!kick** | -- | user [reason] | !kick @Carl#0001 racism | Kicks a member. Reason shows up in the modlogs and in audit logs |
 |**!softban**| -- | user [reason] | !softban @Carl#0001 go away | Bans and immediately unbans a member to clear 48 hours of message history. |
+|**!tempban** | -- | user time [reason] | !tempban @Carl#0001 20h big ugly | Bans a user for the specified duration regardless if they're on the server or not. |
+|**!massban** | -- | users | !massban 123124151241 @Carl#0001 12152252634 123123901231 | Bans more than one person, each ban shows up in the modlog. |
+|**!warn** | -- | user [reason] | !warn @Carl#0001 do not spam reactions | Warns a user, pms them the reason and posts it to the modlog. |
