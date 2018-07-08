@@ -4,6 +4,7 @@ Tags can get complicated, see [advanced tag usage](https://github.com/CarlGroth/
 |---|---|---|---|---|
 |!tag   |tag get   |lookup   |!classdiscords   |This is how you get tags after they're saved.   |
 |!tag create   |add, +    |tagname tagcontent   |!tag + test Hello world   |Makes a tag named test with the content Hello world.   |
+|!tag remove | delete - del | tagname | !tag - test | Removes a tag |
 |!tag ++   |--   |A pastebin link   |--   | Since tags can have an output shorter than their length, using !tag ++ allows you to make them  |
 |!tag append   |+=   |tagname tagcontent   |!tag += test and my mom   |Adds tagcontent to an already existing tag   |
 |!tag alias   | a  |alias tagname   |!tag alias testing test   | Creates a link to an already existing tag, changes made to the original tag means the aliased tag will also be changed. The name you want for the alias is the first argument, the already existing tag is the second.  |
@@ -16,5 +17,5 @@ Tags can get complicated, see [advanced tag usage](https://github.com/CarlGroth/
 |**!tag ownership** | own | -- | -- | With this enabled (disabled by default) tags are 'owned' meaning that unless you're a mod, you can't edit, append or delete other people's tags (You can still create aliases to people's tags) |
 | **!tag modonly** | -- | -- | -- | With this enabled, only mods can manage tags, non-mods can still use them.|
 | **!tag prompt** | -- | -- | -- | Know how trying to create a tag that already exists asks you if you want to edit, or append? With this disabled (enabled by default) it will default to editing the tag |
-| **!tag claim** | -- | tagname | !tag claim realms | Claims a tag from a member who has left the server, only relevant if ownership is enabled |
+| !tag claim | -- | tagname | !tag claim realms | Claims a tag from a member who has left the server, only relevant if ownership is enabled |
 |!tag sub | replace s | tagname from_string to_string | !tag sub invite discord.gg/abc123 discord.gg/xyz999 | Replaces every occurance of from_string with to_string in an already existing tag. This can be extremely useful for expired invite links, slightly outdated information, or anything else that allows you to systematically correct your mistakes. |
