@@ -20,6 +20,7 @@ To remove a bot message, simply delete the message like you would delete any oth
 |**!rr aiou** | -- | -- | -- | Works like **!rr aio** but also marks the message as unique |
 |**!rr aiov** | channel color "text\| description" emoji role | -- | All in one command to create a verification reaction role. |
 |**!rr aioi** | channel color "text\| description" emoji role | -- | All in one command to create an inverse verification reaction role, i.e. one that only removes roles. |
+|**!embed** | channel color "text \| description" | !embed #announcements eeaaee Announcements | Pick up a role in #get-roles to get pinged here | Creates an embed. |
 
 ![](https://i.imgur.com/moovPZy.png)
 
