@@ -21,3 +21,5 @@
 |**!tempban** | -- | user time [reason] | !tempban @Carl#0001 20h big ugly | Bans a user for the specified duration regardless if they're on the server or not. |
 |**!massban** | -- | users | !massban 123124151241 @Carl#0001 12152252634 123123901231 | Bans more than one person, each ban shows up in the modlog. |
 |**!warn** | -- | user [reason] | !warn @Carl#0001 do not spam reactions | Warns a user, pms them the reason and posts it to the modlog. |
+|**!removewarn** | -- | case_id | !removewarn 17 | Removes a warning by its case id. |
+|**!clearwarn** | -- | user | !clearwarn @Carl#0001 | Removes all warnings from a user. |
