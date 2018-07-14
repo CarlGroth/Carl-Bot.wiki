@@ -48,6 +48,28 @@ Returns the current time formatted according to python's strftime, see http://st
 
 **Example:** `The current year is strf{%Y} hehe`
 
+**Redirection blocks** redirect{#channel}
+
+Redirects the output of the tag to the specified channel, the tag user needs to have send message permissions in the pointed channel
+
+**Example:** `$author says: $args redirect{#screaming-out-loud}`
+
+**Requirement blocks** require{#channel, member, role}
+
+takes roles, members and channels. Feel free to mix these, the logic goes as following:
+  Channels are linked together with OR meaning as long as you use the tag in any of the mentioned channels, the channel logic evaluates to true.
+  Roles are linked together with AND meaning you need all the specified roles.
+  Members are linked together with OR meaning you have to be one of the specified members.
+  Together, these are linked together with AND, meaning you can require a role AND a channel in order for it to work.
+
+**Example:** `require{Cool kids} Word around the office is that $author is kind of a big deal`
+
+**Blacklist blocks** blacklist{#channel, member, role}
+
+works like require but the other way. As soon as it sees an entity that it doesn't like, it will evaluate to false.
+
+**Example:** `blacklist{muted, Carl#0001} Wow, this tag really is for cool people only`
+
 **variable assignment** `!{foo=This can be anything}`
 
 In addition to these blocks, it also comes with a few default arguments.  These are:
