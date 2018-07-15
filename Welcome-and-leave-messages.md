@@ -19,4 +19,6 @@ All these messages will be sent to the channel saved with `!set welcome`. Use a 
 
 `$discrim` - The last four digits (0080 for "Carl#0080") does **not** include the hash sign.
 
+`$membercount` - The number of members on the server (after the event has happened)
+
 Also supports `#{random lists, separated by commas}` and `m{1 + 1} math blocks` not sure when you'd ever want a math block but random lists are pretty useful.
