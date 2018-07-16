@@ -2,7 +2,6 @@
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
 |!rtb|-- |-- |--|works like the wow spell did before 7.2.5 (6 buffs maximum)
-|!armory|!pug   |name realm region|!armory joshpriest tarren-mill eu| Looks up information about the character and its progress
 |!pickmyspec|--|--|--|Picks a spec at random (any class)
 |!pickmyclass  |--   |--   |--   |Picks a class at  random   |
 |!invasion  |!invasions   |--   |--   |Shows time until the next broken isles invasion for both EU and NA   |
