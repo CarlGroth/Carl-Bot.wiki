@@ -112,6 +112,12 @@ In addition to these blocks, it also comes with a few default arguments.  These 
 
 `$randomoffline` - A random offline member's nickname
 
+`$membercount` - The total number of members in the server
+
+`$humancount` - The total number of non-bots in the server
+
+`$botcount` - The total number of bots in the server
+
 `$1 $2 $3 etc` - Like $args but only the first, second, third word etc. `!foo bar baz` means $1=bar
 
 
