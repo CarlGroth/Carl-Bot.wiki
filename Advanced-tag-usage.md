@@ -15,7 +15,7 @@ Supports relatively advanced math.
 `+ - * / ^ % sin cos tan exp abs trunc round sgn log ln log2`
 
 **React blocks** `react{:regional_indicator_f:}`
-`reactu{:regional_indicator_x:}`
+`reactu{:regional_indicator_x:, :regional_indicator_d:}`
 
    This will react to the tag(react) or original message (reactu) with the emojis placed inside the brackets
    
