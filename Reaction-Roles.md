@@ -2,6 +2,8 @@ You add roles to yourself by clicking on the reactions, you need manage server t
 
 To remove a bot message, simply delete the message like you would delete any other message, it's handled by the bot automatically.
 
+Each role can only be assigned once per server.
+
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
 |**!rr make**| setup| --|--|Starts the interactive setup to get you started with reaction roles|
