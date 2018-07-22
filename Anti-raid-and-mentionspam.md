@@ -7,3 +7,4 @@
 |**!raid basic** | -- | -- | -- | Basic antiraid. Sets verification level to table flip and deletes messages from members who joined less than 30 minutes ago. |
 |**!raid strict** | -- | -- | -- | Strict antiraid kicks members who joined less than 30 minutes ago whenever they send a message or join a voice channel. |
 |**!raid insane** | -- | -- | -- | Insane antiraid is strict but kicked members who rejoin will immediately be kicked. |
+|**!raid off** | -- | -- | -- | Disables the anti-raid (mentionspam will still be active if you had it). |
