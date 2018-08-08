@@ -6,7 +6,7 @@ I want the bot to respond when I use the prefix `-` to do that, I can type `!pre
 
 #### 2. Setting up all the channels
 
-`!set log  <#channel>` Sets the channel where carlbot will log things such as message deletions, name changes, role updates. More on that later.
+`!log channel <#channel>` Sets the channel where carlbot will log things such as message deletions, name changes, role updates. More on that later.
 
 `!set twitch <#channel>` Sets the channel where twitch notifications are sent.
 
@@ -36,7 +36,7 @@ Since we're doing this from a clean slate, I will use `!modlogs create` to creat
 
 By default, the log will log everything every member does in every channel, this isn't always what we want.
 
-Let's say we don't care about message edits, the way we stop those from showing up in the log is by typing `!log edit`. The `!log` command takes an event as its argument and tries to figure out what you want toggled. Another thing we can do is ignore messages deleted in certain channels. Maybe we don't care about messages deleted in mod channels. `!log ignore #illuminati` is how we'd ignore events from the channel #illuminati.
+Let's say we don't care about message edits, the way we stop those from showing up in the log is by typing `!log edit`. The `!log` command takes an event as its argument and tries to figure out what you want toggled. Another thing we can do is ignore messages deleted in certain channels. Maybe we don't care about messages deleted in mod channels. `!log ignore #illuminati` is how we'd ignore events from the channel #illuminati. Read the full page for more info, it's _very_ customizable.
 
 #### 7. Setting up a mute role
 
