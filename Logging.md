@@ -1,3 +1,5 @@
+Logging might seem daunting at first, but it's extremely straight forward. If you want basic logging, simple type `!log channel <#channel>` and you're set. If you want the full experience with logging split into separate channels, simple type `!log aio` and watch the bot create a category and five channels. 
+
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
 |**!log channel**  |--   |channel   |!set log #bot_logs   |Choose where the bot logs things to. Leave blank to clear the channel.   |
