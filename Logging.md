@@ -29,8 +29,8 @@ Logging might seem daunting at first, but it's extremely straight forward. If yo
 |bans | Bans and unbans | 192 | memberchannel |
 |ban | Just bans | 64 | memberchannel |
 |unban | Just unbans | 128 | memberchannel |
-|join | Name or nickname updates  | 16 | joinchannel |
-|leave | Name or nickname updates  | 16 | joinchannel |
+|join | Name or nickname updates  | 256 | joinchannel |
+|leave | Name or nickname updates  | 512 | joinchannel |
 |channels | Channel creations, updates and deletions | 7168 | serverchannel |
 |channelcreate | Channel creation | 1024 | serverchannel |
 |channelupdate | Channel updates | 2048 | serverchannel |
