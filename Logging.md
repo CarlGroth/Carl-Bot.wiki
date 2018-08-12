@@ -25,6 +25,7 @@ Logging might seem daunting at first, but it's extremely straight forward. If yo
 |edit | Message edits | 2 | messagechannel |
 |purge | Bulk message deletion | 4 | messagechannel |
 |discord | Discord invites posted | 2097152 | messagechannel |
+|role | Member role updates | 8 | memberchannel
 |avatar | Avatar updates | 32 | memberchannel |
 |bans | Bans and unbans | 192 | memberchannel |
 |ban | Just bans | 64 | memberchannel |
