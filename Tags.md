@@ -1,4 +1,4 @@
-Tags can get complicated, see [advanced tag usage](https://github.com/CarlGroth/Carl-Bot/wiki/Advanced-tag-usage) for a more thorough explanation of the tagscript
+Tags can get complicated, see [advanced tag usage](https://github.com/CarlGroth/Carl-Bot/wiki/Tags---Advanced-Usage) for a more thorough explanation of the tagscript
 
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
