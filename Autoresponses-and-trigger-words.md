@@ -60,11 +60,9 @@ In addition to these blocks, it also comes with a few default arguments.  These 
 
 `$server` - The name of the server
 
-`$mention` - The nickname of the first mentioned user or NOTHING if there aren't any mentions
+`$mention` - Mentions the member who triggered the autoresponse
 
 `$nuser` - The _name_ of $user
-
-`$nmention` - The _name_ of $mention
 
 `$nauthor` - The _name_ of $author
 
