@@ -39,6 +39,19 @@ Supports relatively advanced math.
 
 `delete` deletes the trigger message
 
+**Requirement blocks** require{#channel, member, role}
+
+takes roles, members and channels. Feel free to mix these, the logic goes as following:
+  Channels are linked together with OR meaning as long as you use the tag in any of the mentioned channels, the channel logic evaluates to true.
+  Roles are linked together with AND meaning you need all the specified roles.
+  Members are linked together with OR meaning you have to be one of the specified members.
+  Together, these are linked together with AND, meaning you can require a role AND a channel in order for it to work.
+
+**Example:** `require{Cool kids} Word around the office is that $author is kind of a big deal`
+
+**Blacklist blocks** blacklist{#channel, member, role}
+
+works like require but the other way. As soon as it sees an entity that it doesn't like, it will evaluate to false.
 
 **Formatted time blocks** strf{_strftime_}
 
