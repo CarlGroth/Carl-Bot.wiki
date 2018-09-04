@@ -6,7 +6,9 @@
 |**!unignore** | -- | [channel] [command] | !unignore #general temp | Reverses what !ignore does |
 |**!unignore all**   | --  | --   | --  | Unignores all channels (this does not take ignored commands into account)   |
 |**!disable**   |--   | command [subcommand]  | !disable pc top  |This really disables the command globally from the server, not even manage server bypasses this.    |
+|**!disablemany**   |--   | command [subcommands...]  | !disablemany "pc top" cat dog "tag get" |Like !disable except it takes more than one command    |
 |**!enable**   |--   |--   |!enable pc top   |Enables a previously disabled command.   |
+|**!enablemany**   |--   | command [subcommands...]  | !enablemany "pc top" cat dog "tag get" |Like !enable except it takes more than one command    |
 |**!enable all**   |--   |--   |--   |Sets all commands to enabled.   |
 |**!disable all**   |--   |--   |--   |Sets all commands to disabled.  |
 |**!enable mod** | -- | -- | -- | Enables all moderation commands |
