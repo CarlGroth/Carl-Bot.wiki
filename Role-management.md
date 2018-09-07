@@ -16,3 +16,7 @@ These commands are for administrators to manage role assignments in their server
 |**!role rin \<base_role\> \<role\>** | !role rin weeb cool dude | Removes a role from all members with the base_role. Previous example would have removed the "cool dude" role from all weebs. |
 |**!role \[removeall\|purge\|clear\] \<member\>** | !role removeall @dumbguy#1337 | Removes all roles from a member. |
 |**!temprole \<member\> \<when\> \<role\>** | !temprole @coolguy#0001 24h birthday boy | Adds a role for some time and removes it after the time is up. Time can be either before or after the role name. |
+|**!addrank \<roles...\> | !addrank fortnite weeb "f1 fanatic" "koishi fanboy" "tomato lover" | Adds one or more roles so that **any** member can assign it to themselves. |
+|**!removerank \<roles...\> | !removerank fortnite "f1 fanatic" | Removes a rank so that it can no longer be self assigned. |
+|!!rank \<role\> | !rank fortnite | Adds/removes the role to the person who used the command. |
+|!ranks | -- | Lists all whitelisted ranks. |
