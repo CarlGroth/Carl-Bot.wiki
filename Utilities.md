@@ -1,5 +1,7 @@
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
+|!poll | -- | question | !poll should I sleep? | Creates a yes/no poll where you vote with reactions|
+|!quickpoll | -- | question and answers | !quickpoll best game?\| wow \| overwatch \| only losers play games | Use pipes `\|` or commas to separate the questions and answers. The first arg is the question, all after that are individual answers. You can't mix pipes and commas, pipes are intended for polls where you want commas in the question or answer.
 |!define   |d   |word   |!define well   |Shows the oxford dictionary's definition for the word. Note: due to the length of some definitions it might be a good idea to restrict this command to prevent abuse.   |
 |!wolfram   |wa   |input   |!wa e ^ (pi * i) + 1   |This is similar to going to wolframalpha and entering the text yourself. Doesn't support complicated answers.   |
 |!choose   |pick, choice, select   |choices   |!choose go to sleep, play overwatch   |Picks one of your specified arguments. Use commas for multiple words.   |
