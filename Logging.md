@@ -2,7 +2,7 @@ Logging might seem daunting at first, but it's extremely straight forward. If yo
 
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
-|**!log channel**  |--   |channel   |!set log #bot_logs   |Choose where the bot logs things to. Leave blank to clear the channel.   |
+|**!log channel**  |--   |channel   |!log channel #bot_logs   |Choose where the bot logs things to. Leave blank to clear the channel.   |
 |**!log** | -- | [event] | !log channeldelete | See the bottom of the page for all the available events. If used without a subcommand, it displays the server's logging configuration.|
 |**!log messagechannel**| -- | [channel] | !log messagechannel #message-logs | Choose where the bot logs message events to. Leave blank to clear the channel. |
 |**!log memberchannel**| -- | [channel] | !log memberchannel #member-logs | Choose where the bot logs message events to. Leave blank to clear the channel. |
