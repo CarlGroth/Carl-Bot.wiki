@@ -1,3 +1,6 @@
+# GOOGLE LINKS HERE FOR SOME REASON
+# GO TO https://docs.carl.gg/roles/reaction-roles FOR NEW DOCS AND https://carl.gg FOR THE DASHBOARD
+
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
 |**!feed**   | !feeds  |--   |--   |Lists all the feeds that have been set up in the server.   |
