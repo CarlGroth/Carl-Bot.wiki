@@ -1,3 +1,6 @@
+# GOOGLE LINKS HERE FOR SOME REASON
+# GO TO https://docs.carl.gg/roles/reaction-roles FOR NEW DOCS AND https://carl.gg FOR THE DASHBOARD
+
 |Name|Aliases   |Args   |Example   |Usage
 |---|---|---|---|---|
 |**!mentionspam**   |-- | count   | !mentionspam 5  | Enables the bot to automatically punish mentionspammers. By default this action is banning, but it can be changed using the next command.  |
