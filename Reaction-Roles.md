@@ -1,3 +1,6 @@
+# GOOGLE LINKS HERE FOR SOME REASON
+# GO TO https://docs.carl.gg/roles/reaction-roles FOR NEW DOCS AND https://carl.gg FOR THE DASHBOARD
+
 You add roles to yourself by clicking on the reactions, you need manage server to make the reaction message and both you and the bot has to be able to assign the roles (it will warn you about this while creating it)
 
 To remove a bot message, simply delete the message like you would delete any other message, it's handled by the bot automatically.
